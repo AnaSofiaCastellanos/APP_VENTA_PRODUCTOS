@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+.contenedor_form, .contenedor_form_login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(199, 199, 195,.427);
+    border-radius: 10px;
+    margin: 10% auto;
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 10px rgba(0,0,0.3);
+    padding: 10px;
+    text-align: center;
+}
+.contenedor_form form {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+}
+.contenedor_form_login form{
+    width: 400px;
+}
+.contenedor_form .title , .contenedor_form_login .title{
+    font-weight: none;
+    margin-bottom: 15px;
+}
+.contenedor_form input, .contenedor_form select, .contenedor_form_login input{
+    width: 300px;
+    height: 40px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px;
+    padding: 0 15px;
+    background-color: white;
+    font-size: 15px;
+}
+.contenedor-input input, .contenedor-input select{
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    background-color: inherit;
+    
+    margin-left: 30px;
+}
+.contenedor_form_login #iniciarSesion, .contenedor_form #registrarse{
+    background-color:rgb(32, 69, 181);
+    color:white;
+    border-radius: 10px;
+    border:none;
+    cursor: pointer;
+    padding:10px;
+    font-weight: bolder;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+.contenedor_form_login #iniciarSesion:hover, .contenedor_form #registrarse:hover{
+    background-color: rgb(94, 116, 180);
+   
+}
+.contenedor_form .redireccion a, .contenedor_form_login a{
+    color:rgb(32, 69, 181);
+    font-size: 25px;
+}
